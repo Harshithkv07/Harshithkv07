@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="250" viewBox="0 0 420 250" >
+  <defs>
+    <linearGradient id="pg-apollo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b12d23"/><stop offset="1" stop-color="#8b2017"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="418" height="248" fill="url(#pg-apollo)"/>
+  <rect x="11" y="11" width="398" height="228" fill="none" stroke="#f3e6cc" stroke-width=".8" opacity=".55"/>
+  <path d="M16 30 V16 H30" fill="none" stroke="#f3e6cc" stroke-width="1.2" opacity=".75"/><path d="M404 30 V16 H390" fill="none" stroke="#f3e6cc" stroke-width="1.2" opacity=".75"/><path d="M16 220 V234 H30" fill="none" stroke="#f3e6cc" stroke-width="1.2" opacity=".75"/><path d="M404 220 V234 H390" fill="none" stroke="#f3e6cc" stroke-width="1.2" opacity=".75"/>
+  <g stroke="#f3e6cc" fill="none" opacity=".22" stroke-width="1.2">
+    <ellipse cx="344" cy="70" rx="46" ry="18" transform="rotate(-24 344 70)"/>
+    <circle cx="344" cy="70" r="14"/><path d="M348 57 A11 11 0 1 0 348 83 A9 11 0 1 1 348 57 Z" fill="#f3e6cc" opacity=".35"/>
+    <path d="M50 56 H76 M63 43 V69" stroke-width="1"/>
+  </g>
+  
+  <text x="210" y="44" text-anchor="middle" font-family="'IM Fell English SC','IM Fell DW Pica',Georgia,'Times New Roman',serif" font-size="13" letter-spacing="4" fill="#f3e6cc" opacity=".85">PLATE IV</text>
+  <text x="210" y="102" text-anchor="middle" font-family="'IM Fell English SC','IM Fell DW Pica',Georgia,'Times New Roman',serif" font-size="33" fill="#f3e6cc">Apollo Patches</text>
+  <text x="210" y="134" text-anchor="middle" font-family="'IM Fell DW Pica',Georgia,'Times New Roman',serif" font-style="italic" font-size="17" fill="#f3e6cc" opacity=".9">A design guide</text>
+  <g transform="translate(210 160) scale(0.7)" fill="#f3e6cc">
+    <path d="M0 -9 C6 -9 9 -4 9 0 C9 4 6 9 0 9 C3 5 3 -5 0 -9Z"/>
+    <path d="M0 -9 C-6 -9 -9 -4 -9 0 C-9 4 -6 9 0 9 C-3 5 -3 -5 0 -9Z" opacity=".85"/>
+    <circle cx="0" cy="0" r="2.2" fill="#f3e6cc"/>
+    <path d="M12 0 H60" stroke="#f3e6cc" stroke-width="1.2"/><path d="M-12 0 H-60" stroke="#f3e6cc" stroke-width="1.2"/>
+    <circle cx="64" cy="0" r="1.8"/><circle cx="-64" cy="0" r="1.8"/></g>
+  <text x="210" y="198" text-anchor="middle" font-family="'IM Fell English SC','IM Fell DW Pica',Georgia,'Times New Roman',serif" font-size="12.5" letter-spacing="2" fill="#f3e6cc" opacity=".88">ASTRO · TYPESCRIPT · SVG</text>
+  <text x="210" y="220" text-anchor="middle" font-family="'IM Fell DW Pica',Georgia,'Times New Roman',serif" font-style="italic" font-size="13" fill="#f3e6cc" opacity=".72">Open source</text></svg>

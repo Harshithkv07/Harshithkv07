@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="225" viewBox="0 0 440 225" >
+  <rect width="440" height="225" fill="#17110d"/>
+  <rect x="8" y="8" width="424" height="209" fill="none" stroke="#c4392d" stroke-width="1.4"/>
+  <rect x="13" y="13" width="414" height="199" fill="none" stroke="#c4392d" stroke-width=".6" opacity=".6"/>
+  <text x="30" y="42" font-family="'IM Fell English SC','IM Fell DW Pica',Georgia,'Times New Roman',serif" font-size="18" letter-spacing="2" fill="#c4392d">INKS IN USE</text>
+  <text x="410" y="42" text-anchor="end" font-family="'IM Fell DW Pica',Georgia,'Times New Roman',serif" font-style="italic" font-size="13" fill="#e9dcc3" opacity=".7">By repository bytes</text>
+  <line x1="30" y1="54" x2="410" y2="54" stroke="#c4392d" stroke-width=".8" opacity=".65"/>
+  <rect x="30" y="70" width="380" height="8" rx="2" fill="#281d16"/>
+  <rect x="30.0" y="70" width="154.7" height="8" fill="#2aa198"/><rect x="184.7" y="70" width="66.9" height="8" fill="#3572A5"/><rect x="251.5" y="70" width="44.8" height="8" fill="#c4392d"/><rect x="296.4" y="70" width="42.9" height="8" fill="#d4a23a"/><rect x="339.3" y="70" width="21.7" height="8" fill="#c95d3a"/><rect x="361.0" y="70" width="16.3" height="8" fill="#7b6b9e"/><rect x="377.3" y="70" width="32.7" height="8" fill="#6a594d"/>
+  <circle cx="35" cy="104" r="3.5" fill="#2aa198"/>
+    <text x="45" y="108" font-family="'IM Fell DW Pica',Georgia,'Times New Roman',serif" font-size="14" fill="#e9dcc3">Dart</text>
+    <text x="210" y="108" text-anchor="end" font-family="'IM Fell English SC','IM Fell DW Pica',Georgia,'Times New Roman',serif" font-size="14" fill="#c4392d">40.7%</text>
+    <rect x="30" y="114" width="180" height="3" rx="1.5" fill="#281d16"/>
+    <rect x="30" y="114" width="162.8" height="3" rx="1.5" fill="#2aa198"/><circle cx="230" cy="104" r="3.5" fill="#3572A5"/>
+    <text x="240" y="108" font-family="'IM Fell DW Pica',Georgia,'Times New Roman',serif" font-size="14" fill="#e9dcc3">Python</text>
+    <text x="405" y="108" text-anchor="end" font-family="'IM Fell English SC','IM Fell DW Pica',Georgia,'Times New Roman',serif" font-size="14" fill="#c4392d">17.6%</text>
+    <rect x="225" y="114" width="180" height="3" rx="1.5" fill="#281d16"/>
+    <rect x="225" y="114" width="70.4" height="3" rx="1.5" fill="#3572A5"/><circle cx="35" cy="132" r="3.5" fill="#c4392d"/>
+    <text x="45" y="136" font-family="'IM Fell DW Pica',Georgia,'Times New Roman',serif" font-size="14" fill="#e9dcc3">TypeScript</text>
+    <text x="210" y="136" text-anchor="end" font-family="'IM Fell English SC','IM Fell DW Pica',Georgia,'Times New Roman',serif" font-size="14" fill="#c4392d">11.8%</text>
+    <rect x="30" y="142" width="180" height="3" rx="1.5" fill="#281d16"/>
+    <rect x="30" y="142" width="47.2" height="3" rx="1.5" fill="#c4392d"/><circle cx="230" cy="132" r="3.5" fill="#d4a23a"/>
+    <text x="240" y="136" font-family="'IM Fell DW Pica',Georgia,'Times New Roman',serif" font-size="14" fill="#e9dcc3">JavaScript</text>
+    <text x="405" y="136" text-anchor="end" font-family="'IM Fell English SC','IM Fell DW Pica',Georgia,'Times New Roman',serif" font-size="14" fill="#c4392d">11.3%</text>
+    <rect x="225" y="142" width="180" height="3" rx="1.5" fill="#281d16"/>
+    <rect x="225" y="142" width="45.2" height="3" rx="1.5" fill="#d4a23a"/><circle cx="35" cy="160" r="3.5" fill="#c95d3a"/>
+    <text x="45" y="164" font-family="'IM Fell DW Pica',Georgia,'Times New Roman',serif" font-size="14" fill="#e9dcc3">HTML</text>
+    <text x="210" y="164" text-anchor="end" font-family="'IM Fell English SC','IM Fell DW Pica',Georgia,'Times New Roman',serif" font-size="14" fill="#c4392d">5.7%</text>
+    <rect x="30" y="170" width="180" height="3" rx="1.5" fill="#281d16"/>
+    <rect x="30" y="170" width="22.8" height="3" rx="1.5" fill="#c95d3a"/><circle cx="230" cy="160" r="3.5" fill="#7b6b9e"/>
+    <text x="240" y="164" font-family="'IM Fell DW Pica',Georgia,'Times New Roman',serif" font-size="14" fill="#e9dcc3">CSS</text>
+    <text x="405" y="164" text-anchor="end" font-family="'IM Fell English SC','IM Fell DW Pica',Georgia,'Times New Roman',serif" font-size="14" fill="#c4392d">4.3%</text>
+    <rect x="225" y="170" width="180" height="3" rx="1.5" fill="#281d16"/>
+    <rect x="225" y="170" width="17.2" height="3" rx="1.5" fill="#7b6b9e"/>
+  <text x="30" y="200" font-family="'IM Fell DW Pica',Georgia,'Times New Roman',serif" font-style="italic" font-size="12" fill="#e9dcc3" opacity=".58">Non-fork public repositories · Dec 2026</text></svg>
